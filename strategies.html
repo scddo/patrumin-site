@@ -5,8 +5,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Equity Strategies | Patrumin Investors</title>
+<link rel="icon" href="/favicon.ico?v=20261222" sizes="16x16 20x20 24x24 32x32 48x48 64x64 128x128 256x256">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png?v=20261222">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261222">
 <meta content="Patrumin Investors offers research-led U.S. equity strategies including Smallcap, Dividends Plus+, Allcap, SMICROCAP, and custom balanced portfolios." name="description"/>
-<link rel="stylesheet" href="styles.css?v=52">
+<link rel="stylesheet" href="styles.css?v=20261222">
 <script>
 /* Theme boot — runs before first paint so there is no flash.
    An explicit choice in localStorage wins; otherwise the OS/browser
@@ -41,22 +44,23 @@
 <div class="nav-links" id="site-menu">
 <a data-i18n="navPhilosophy" href="index.html#philosophy">Investment Philosophy</a>
 <div class="nav-item nav-item--has-menu">
-<a class="nav-trigger" data-i18n="navStrategies" href="strategies.html">Equity Strategies</a>
+<a class="nav-trigger" data-i18n="navStrategies" href="strategies.html?v=20261222">Equity Strategies</a>
 <div aria-label="Equity investment strategies" class="nav-menu">
-<a data-i18n="navSmallcap" href="strategies.html#strategy-smallcap">U.S. Smallcap Equity</a>
-<a data-i18n="navDividends" href="strategies.html#strategy-dividends-plus">U.S. Dividends Plus+</a>
-<a data-i18n="navAllcap" href="strategies.html#strategy-allcap">U.S. Allcap Equity</a>
-<a data-i18n="navSmicrocap" href="strategies.html#strategy-smicrocap">U.S. SMICROCAP Growth</a>
-<a data-i18n="navBalancedEqIncome" href="strategies.html#strategy-balanced-equity-income">Custom Balanced Equity-Income</a>
-<a data-i18n="navCustomBalanced" href="strategies.html#strategy-custom-balanced">Custom Balanced</a>
+<a data-i18n="navSmallcap" href="strategies.html?v=20261222#strategy-smallcap">U.S. Smallcap Equity</a>
+<a data-i18n="navDividends" href="strategies.html?v=20261222#strategy-dividends-plus">U.S. Dividends Plus+</a>
+<a data-i18n="navAllcap" href="strategies.html?v=20261222#strategy-allcap">U.S. Allcap Equity</a>
+<a data-i18n="navSmicrocap" href="strategies.html?v=20261222#strategy-smicrocap">U.S. SMICROCAP Growth</a>
+<a data-i18n="navBalancedEqIncome" href="strategies.html?v=20261222#strategy-balanced-equity-income">Custom Balanced Equity-Income</a>
+<a data-i18n="navCustomBalanced" href="strategies.html?v=20261222#strategy-custom-balanced">Custom Balanced</a>
 </div>
 </div>
 <a data-i18n="navCapabilities" href="capabilities.html">Capabilities</a>
-<a data-i18n="navGipsComposite" href="gips.html">GIPS<sup class="reg">®</sup> Reports</a>
+<a data-i18n="navGipsComposite" href="gips.html?v=20261222">GIPS<sup class="reg">®</sup> Reports</a>
 <a data-i18n="navPerformance" href="performance.html">Equity Performance</a>
-<a data-i18n="navInsights" href="insights.html">Insights</a>
+<a data-i18n="navInsights" href="insights.html">Insights and Media</a>
 <a data-i18n="navAbout" href="about.html">About</a>
 <a data-i18n="navContact" href="#contact">Contact Us</a>
+<a class="nav-dedio" href="/dedio-capital/">Dedio Capital</a>
 </div>
 <div aria-label="Utilities" class="nav-aux">
 <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode">
@@ -64,8 +68,7 @@
 <svg class="theme-toggle__sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.2v2.4M12 19.4v2.4M4.1 4.1l1.7 1.7M18.2 18.2l1.7 1.7M2.2 12h2.4M19.4 12h2.4M4.1 19.9l1.7-1.7M18.2 5.8l1.7-1.7"></path></svg>
 </button>
 <label class="language-switch" for="language-select">
-<svg aria-hidden="true" class="lang-globe" fill="none" height="13" stroke="currentColor" stroke-width="1.5" viewbox="0 0 16 16" width="13"><circle cx="8" cy="8" r="6.5"></circle><ellipse cx="8" cy="8" rx="2.9" ry="6.5"></ellipse><line x1="1.5" x2="14.5" y1="8" y2="8"></line><line x1="2" x2="14" y1="5" y2="5"></line><line x1="2" x2="14" y1="11" y2="11"></line></svg>
-<span aria-hidden="true" class="language-switch__label">English</span>
+<svg class="lang-globe" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
 <select aria-label="Select language" id="language-select">
 <option value="en">English</option>
 <option value="zh">中文</option>
@@ -96,7 +99,7 @@
 <a href="#strategy-custom-balanced">Custom Balanced</a>
 </div>
 <!-- ① Smallcap -->
-<article class="strategy-panel" id="strategy-smallcap"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. Smallcap Equity Strategy</h3><span class="strategy-panel__tag">Concentrated smaller-company equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html">GIPS<sup class="reg">®</sup> Report</a></div>
+<article class="strategy-panel" id="strategy-smallcap"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. Smallcap Equity Strategy</h3><span class="strategy-panel__tag">Concentrated smaller-company equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html?v=20261222">GIPS<sup class="reg">®</sup> Report</a></div>
 
 
 <div class="strategy-panel__body">
@@ -107,7 +110,7 @@
 
 </div></article>
 <!-- ② Dividends Plus+ -->
-<article class="strategy-panel" id="strategy-dividends-plus"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. Dividends Plus+ Equity Strategy</h3><span class="strategy-panel__tag">Dividend-focused U.S. equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html">GIPS<sup class="reg">®</sup> Report</a></div>
+<article class="strategy-panel" id="strategy-dividends-plus"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. Dividends Plus+ Equity Strategy</h3><span class="strategy-panel__tag">Dividend-focused U.S. equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html?v=20261222">GIPS<sup class="reg">®</sup> Report</a></div>
 
 
 <div class="strategy-panel__body">
@@ -117,7 +120,7 @@
 <p>We are especially attracted to companies which have products or services that fundamentally change the spending behavior of consumers or their business customers and pay dividends or are increasing their dividends.</p>
 </div></article>
 <!-- ③ Allcap -->
-<article class="strategy-panel" id="strategy-allcap"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. Allcap Equity Strategy</h3><span class="strategy-panel__tag">All-capitalization U.S. equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html">GIPS<sup class="reg">®</sup> Report</a></div>
+<article class="strategy-panel" id="strategy-allcap"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. Allcap Equity Strategy</h3><span class="strategy-panel__tag">All-capitalization U.S. equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html?v=20261222">GIPS<sup class="reg">®</sup> Report</a></div>
 
 
 <div class="strategy-panel__body">
@@ -127,7 +130,7 @@
 <p>We are especially attracted to companies which have products or services that fundamentally change the spending behavior of consumers or their business customers.</p>
 </div></article>
 <!-- ④ SMICROCAP -->
-<article class="strategy-panel" id="strategy-smicrocap"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. SMICROCAP Growth Equity Strategy</h3><span class="strategy-panel__tag">Concentrated micro &amp; small-cap equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html">GIPS<sup class="reg">®</sup> Report</a></div>
+<article class="strategy-panel" id="strategy-smicrocap"><div class="strategy-panel__top"><div class="strategy-panel__heading"><h3 class="strategy-panel__name">Patrumin U.S. SMICROCAP Growth Equity Strategy</h3><span class="strategy-panel__tag">Concentrated micro &amp; small-cap equity</span></div><a class="button button--outline strategy-panel__cta" href="gips.html?v=20261222">GIPS<sup class="reg">®</sup> Report</a></div>
 
 
 <div class="strategy-panel__body">
@@ -226,7 +229,7 @@
 <p>Not all services referenced on this site are available in every state and through every advisor listed. For additional information, please contact <a href="mailto:info@patrumin.com">info@patrumin.com</a> or call <a href="tel:+18447287864">844-728-7864</a>.</p>
 <p>Past performance does not guarantee future results. Investing involves risk, including possible loss of principal. Information presented here is for educational purposes and should not be considered a guarantee or promise of investment results.</p>
 <p>Patrumin Investors claims compliance with the Global Investment Performance Standards (GIPS<sup class="reg">®</sup>). To obtain a list of composite descriptions or a GIPS<sup class="reg">®</sup> compliant presentation, please contact <a href="mailto:info@patrumin.com">info@patrumin.com</a>.</p>
-<p class="footer-meta">© 2026 Patrumin Investors, LLC | <a href="privacy.html">Privacy Policy</a> | <a href="legal.html">Legal Disclosures</a> | <a href="https://www.patrumin.com/form-adv" rel="noopener" target="_blank">Form ADV2</a></p>
+<p class="footer-meta">© 2026 Patrumin Investors, LLC | <a href="privacy.html">Privacy Policy</a> | <a href="legal.html">Legal Disclosures</a> | <a href="https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1066094" target="_blank" rel="noopener noreferrer">Form Adv Part 2</a></p>
 </div>
 </footer>
 <!-- GIPS<sup class="reg">®</sup> Email Capture Modal -->
@@ -257,6 +260,7 @@
 </div>
 </div>
 </div>
-<script src="script.js?v=26"></script>
+<script src="footer-adv.js?v=1"></script>
+<script src="script.js?v=20261222"></script>
 </body>
 </html>
