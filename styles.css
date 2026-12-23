@@ -89,10 +89,6 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-body.nav-open {
-  overflow: hidden;
-}
-
 img {
   display: block;
   max-width: 100%;
@@ -2077,10 +2073,6 @@ main section[id] {
     --header-height: 86px;
   }
 
-  body.nav-open {
-    overflow: auto;
-  }
-
   .main-nav {
     min-height: 86px;
   }
@@ -2106,7 +2098,7 @@ main section[id] {
     position: absolute;
     left: 0;
     right: 0;
-    top: 86px;
+    top: 100%;
     display: grid;
     gap: 0;
     max-height: 0;
